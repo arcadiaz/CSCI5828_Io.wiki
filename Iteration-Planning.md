@@ -9,6 +9,8 @@ This is a 3 credit hour course, so we each spend approximately 6-8 hours outside
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=2024658506&format=image)
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=969310715&format=image)
 
+Actual velocity: 4 story points.
+
 ## Iteration 2
 
 ## Iteration 3
