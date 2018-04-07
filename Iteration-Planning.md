@@ -16,13 +16,13 @@ Actual velocity: 4 story points.
 (Arcadia accidentally pushed some changes using another Github account (arcadia9435).)
 
 Arcadia:
-* created mockups (shown on project page)
-* worked on establishing the connection with the Twitch IRC
-* added a basic frontend chat UI
+* created mockups (shown on the project page)
+* worked on establishing the connection with the Twitch IRC (sending and displaying messages)
+* added a basic frontend chat UI and related back-end functions
 * developed a basic login page where users could add their nickname, password, and desired channel
 
 Bu Sun 
-* refinined the chatbox CSS 
+* refined the chatbox CSS 
 * deployed to the EC2 instance.
 
 Please see the homepage of the wiki for instructions on how to access our prototype.
