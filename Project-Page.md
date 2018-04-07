@@ -1,12 +1,9 @@
 We aim to create a web based IRC chat client designed specifically for Twitch users. In addition to a basic chat box, the web application will provide statistics about the chat designed to enrich the user experience. We plan to have statistics like the # of emotes (Twitch emojis) for a certain number of messages, as well as commonly used words in recent messages. 
 
-Our initial prototype (without statistics) looks like this:
+We envision that it will look something like this:
 
-![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/iochat.png)
-
-Here is the prototype with a separate login and chat:
-![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/loginPage.pdf)
-![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/chatPage-mockup.pdf)
+![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/Login.png)
+![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/chat.png)
 
 
 Users will be able to login to a specific channel and interact with the chat while receiving realtime updates about the status of the chat.
