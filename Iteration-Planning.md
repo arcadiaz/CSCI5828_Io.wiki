@@ -24,6 +24,7 @@ Arcadia:
 Bu Sun 
 * refined the chatbox CSS 
 * deployed to the EC2 instance.
+* worked on documentation
 
 Please see the homepage of the wiki for instructions on how to access our prototype.
 
