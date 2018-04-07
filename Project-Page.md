@@ -1,4 +1,4 @@
-We aim to create a web based IRC chat client designed specifically for Twitch users. In addition to a basic chat box, the web application will provide statistics about the chat designed to enrich the user experience. We plan to have statistics like the # of emotes (Twitch emojis) for a certain number of messages, as well as commonly used words in recent messages. 
+We aim to create a web based IRC chat client designed specifically for [Twitch](https://www.twitch.tv/) users. In addition to a basic chat box, the web application will provide statistics about the chat designed to enrich the user experience. We plan to have statistics like the # of emotes (Twitch emojis) for a certain number of messages, as well as commonly used words in recent messages. 
 
 We envision that it will look something like this:
 
