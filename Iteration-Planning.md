@@ -1,5 +1,5 @@
 ## Project Set-Up (Homework 4)
-We met in person to develop user stories and implementation tasks, and Bu Sun typed these into Trello. Arcadia did research on Twitch IRC clients and Bu Sun set up a EC2 instance and deployed a basic template project.
+We met in person to develop user stories and implementation tasks. Bu Sun typed these tasks into Trello as they were discussed. Arcadia did research on Twitch IRC clients and Bu Sun set up a EC2 instance and deployed a basic template project.
 
 ## Iteration 1 (Homework 5)
 
