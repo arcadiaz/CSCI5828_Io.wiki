@@ -3,13 +3,14 @@
 ### Our Thought Process
 This is a 3 credit hour course, so we each spend approximately 6-8 hours outside of class per week. There are two of us, so we have 2 days of ideal work per week, and 4 days for a 2 week iteration. If we assume we have a .5 conversion from ideal to actual days, we have 2 business days, or 16 hours between both of us.
 
-
 ## Iteration 1
 
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=2024658506&format=image)
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=969310715&format=image)
 
 Actual velocity: 4 story points.
+
+(Arcadia accidentally pushed some changes using another Github account (arcadia9435).)
 
 ## Iteration 2
 
