@@ -9,7 +9,7 @@ However, we later changed the design to this:
 
 Users will be able to login to a specific channel and interact with the chat while receiving real-time updates about the status of the chat.
 
-We are using node as middleware and HTML and CSS with some Twitter Bootstrap for the frontend interface. We plan to use D3.js for creating real-time graphs.
+We are using Node.js for the server and Express as our web framework. On the frontend, we are using HTML and CSS with some Twitter Bootstrap. We plan to use D3.js for creating real-time graphs.
 
 Our system will be deployed on an Amazon EC2 instance.
 
