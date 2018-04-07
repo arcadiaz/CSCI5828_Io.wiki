@@ -18,8 +18,8 @@ Actual velocity: 4 story points.
 Arcadia:
 * created mockups (shown on the project page)
 * worked on establishing the connection with the Twitch IRC (sending and displaying messages)
-* added a basic frontend chat UI and related back-end functions
-* developed a basic login page where users could add their nickname, password, and desired channel
+* added a basic frontend chat UI that works with the IRC
+* developed a basic login page where users could enter their nickname, password, and desired channel
 
 Bu Sun 
 * refined the chatbox CSS 
