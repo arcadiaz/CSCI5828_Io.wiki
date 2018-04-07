@@ -4,6 +4,11 @@ Our initial prototype (without statistics) looks like this:
 
 ![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/iochat.png)
 
+Here is the prototype with a separate login and chat:
+![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/loginPage.pdf)
+![](https://github.com/arcadiaz/CSCI5828_Io/blob/master/chatPage-mockup.pdf)
+
+
 Users will be able to login to a specific channel and interact with the chat while receiving realtime updates about the status of the chat.
 
 We are using node as middleware and HTML and CSS with some Twitter Bootstrap for the frontend interface. We plan to use D3.js for creating real-time graphs.
