@@ -14,3 +14,5 @@ Actual velocity: 4 story points.
 ## Iteration 2
 
 ## Iteration 3
+
+[Link to Spreadsheet for Story Point Tracking](https://docs.google.com/spreadsheets/d/1GUbwNDZugFDieAeu9uQVZKs0s0tv3uuCIPcVop3HMfA/edit?usp=sharing)
