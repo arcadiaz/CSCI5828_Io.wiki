@@ -15,6 +15,16 @@ Actual velocity: 4 story points.
 
 (Arcadia accidentally pushed some changes using another Github account (arcadia9435).)
 
+Arcadia worked on establishing the connection with the Twitch IRC and adding a basic frontend chat UI. Arcadia also developed a basic login page where users could add their nickname, password, and desired channel. Bu Sun worked on refining the chatbox CSS and deploying the system to the EC2 instance.
+
+Our prototype is deployed here: http://ec2-34-210-139-85.us-west-2.compute.amazonaws.com/
+
+Please log in with these credentials:
+
+**nickname:** busunkim96
+
+**password:** oauth:gzx3qj2b3ibfalri7cn7zg0qpisllk
+
 ## Iteration 2
 
 ## Iteration 3
