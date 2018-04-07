@@ -12,4 +12,4 @@ Our system will be deployed on an Amazon EC2 instance.
 
 We plan to communicate primarily over slack and also in person. 
 
-At the moment, we have not made definitive decisions on roles over the course of the project. For this past iteration, Arcadia worked on establishing the connection with the Twitch IRC and adding a basic frontend chat UI. Bu Sun worked on refining the CSS and deploying the system to the EC2 instance.
+At the moment, we have not made definitive decisions on roles over the course of the project. 
