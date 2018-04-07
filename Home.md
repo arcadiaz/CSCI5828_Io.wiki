@@ -5,5 +5,6 @@ Our prototype is deployed here: http://ec2-34-210-139-85.us-west-2.compute.amazo
 
 Please log in with these credentials:
 
-nickname: busunkim96
-password: oauth:gzx3qj2b3ibfalri7cn7zg0qpisllk
+**nickname:** busunkim96
+
+**password:** oauth:gzx3qj2b3ibfalri7cn7zg0qpisllk
