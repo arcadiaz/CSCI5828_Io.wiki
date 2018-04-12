@@ -13,7 +13,7 @@ This is a 3 credit hour course, so we each spend approximately 6-8 hours outside
 
 Actual velocity: 4 story points.
 
-(Arcadia accidentally pushed some changes using another Github account (arcadia9435).)
+(Arcadia accidentally pushed some changes using another Github account)
 
 Arcadia:
 * created mockups (shown on the project page)
