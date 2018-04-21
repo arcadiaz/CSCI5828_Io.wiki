@@ -35,12 +35,17 @@ We took in 5 story points (7 hrs of estimated implementation tasks) and complete
 
 
 Arcadia:
+* improved UI with bootstrap
+* added validation and error messages for failed logins
 * set up remote mySQL database on AWS RDS
 * refactored index.js to separate database functionality into an external file db_tools.js
+* added mocha/chai dependency for testing
 
 Bu Sun
+* reformatted CSS for login error messages
 * created database table to store messages
 * created local mySQL database and functions to insert messages and retrieve recent messages
+* wrote some unit tests for testing database functions
 
 Actual velocity: 4 story points
 
