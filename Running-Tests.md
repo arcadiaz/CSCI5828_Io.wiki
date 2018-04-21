@@ -1,13 +1,19 @@
 We are using mocha and chai for testing. Our tests reside in the `test/` directory. 
 
 To run tests:
-`npm install`
-`npm test`
+1. `npm install --global mocha`
+2. `npm test`
 
 Tests currently check that the database functions work correctly.
 
 ```
- √ #establish_db_connection should be able to establish db connection: 112ms
+C:\Users\Bu Sun\Documents\GitHub\hanbok\CSCI5828_Io\IOchat>npm test
+
+> io-chat@0.0.1 test C:\Users\Bu Sun\Documents\GitHub\hanbok\CSCI5828_Io\IOchat
+> mocha --reporter list
+
+
+  √ #establish_db_connection should be able to establish db connection: 112ms
     #insert message should insert message succesfully: successfully connected
   √ #insert message should insert message succesfully: 400ms
     #retrieve messages should get 0 messages for nonexistent user: SELECT * FROM `messages` WHERE username='doesNotExistUser1' AND channel='testChannel1' AND time_stamp >= NOW() - INTERVAL 5 MINUTE;
@@ -22,4 +28,5 @@ successfully connected
   √ #retrieve messages should get inserted message: 478ms
 
   5 passing (2s)
+
 ```
