@@ -28,7 +28,21 @@ Bu Sun
 
 Please see the homepage of the wiki for instructions on how to access our prototype.
 
-## Iteration 2
+## Iteration 2 (Homework 5)
+We took in 5 story points (7 hrs of estimated implementation tasks) and completed 6.5 hrs worth of implementation tasks.
+
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=281188134&format=image)
+
+
+Arcadia:
+* set up remote mySQL database on AWS RDS
+* refactored index.js to separate database functionality into an external file db_tools.js
+
+Bu Sun
+* created database table to store messages
+* created local mySQL database and functions to insert messages and retrieve recent messages
+
+Actual velocity: 4 story points
 
 ## Iteration 3
 
