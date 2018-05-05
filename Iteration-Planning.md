@@ -51,7 +51,7 @@ Actual velocity: 4 story points
 
 ## Iteration 3
 ![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=979467382&format=image)
-
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=2024658506&format=image)
 We took in 8 points and were able to complete them. There are some uncompleted stories left in trello.
 
 Arcadia
