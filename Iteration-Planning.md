@@ -50,5 +50,19 @@ Bu Sun
 Actual velocity: 4 story points
 
 ## Iteration 3
+![](https://docs.google.com/spreadsheets/d/e/2PACX-1vS17GU9K06428Gijz3YvFnFnD4fiM5oX7XFYI2_Zxkt7m79ZN2dPIuYYEo8896yQJ9CYcGwWHj7lN5K/pubchart?oid=979467382&format=image)
+
+We took in 8 points and were able to complete them. There are some uncompleted stories left in trello.
+
+Arcadia
+* modifying CSS
+* add database functionality to Python
+* natural language processing to get statistics in Python
+
+Bu Sun
+* modifying CSS
+* setting up Flask
+* creating jquery get request to python
+* deployment on AWS
 
 [Link to Spreadsheet for Story Point Tracking](https://docs.google.com/spreadsheets/d/1GUbwNDZugFDieAeu9uQVZKs0s0tv3uuCIPcVop3HMfA/edit?usp=sharing)
